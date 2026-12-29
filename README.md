@@ -35,5 +35,3 @@ A from-scratch **PCVR mod** for the Steam version of **Hello Neighbor** (UE 4.20
 | **Trigger** *(near switch / bed / wardrobe)* | Toggle light switch / Hide / Exit hiding |
 | **A** *(Right)* | Jump |
 | **B** *(Right)* | Crouch |
-| **F3** *(Keyboard)* | Toggle PC spectator mirror |
-| **F10** *(Keyboard)* | Re-center VR logo void |
