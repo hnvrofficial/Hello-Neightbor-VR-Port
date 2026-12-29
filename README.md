@@ -1,6 +1,6 @@
 # Hello Neighbor VR
 
-A from-scratch **PCVR mod** for the Steam version of **Hello Neighbor** (UE 4.20.3), featuring native OpenXR 90 Hz stereo rendering, 6DoF head tracking, VR hands, and physical world interactions.
+A from-scratch **PCVR Port** for the Steam version of **Hello Neighbor** (UE 4.20.3), featuring native OpenXR 90 Hz stereo rendering, 6DoF head tracking, VR hands, and physical world interactions.
 
 ---
 
